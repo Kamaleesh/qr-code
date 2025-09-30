@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Arial', sans-serif;
+    background-color: #d6e2f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  
+  /* Card */
+  .card {
+    background: #fff;
+    border-radius: 15px;
+    width: 320px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  }
+  
+  /* QR Code */
+  .card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+  
+  /* Heading */
+  .card h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1f3251;
+    margin-bottom: 15px;
+    line-height: 1.4;
+  }
+  
+  /* Paragraph */
+  .card p {
+    font-size: 15px;
+    color: #7b879d;
+    line-height: 1.5;
+  }
